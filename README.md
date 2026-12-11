@@ -1,12 +1,27 @@
-# Nexora Vet APK Downloads
+# NEXORA Vet APK downloads
 
 This public repository contains **APK downloads only**, not the mobile source code.
 
-## Current test release
+## Where to download NEXORA Vet
 
-- Nexora Vet TEST, 2026-11-23
-- Connects to `test.drpaws.ai` (`pet_spot_elsahel_test`).
-- Android package `com.example.petspot_vet_mobile`.
-- For testing only; do not use it as a production clinical release.
-- New doctors require administrator approval before clinical access.
-- SHA256: `da950f9fcb523821303977b1cc0a799314d4ea598e0f0704f05cd554b4e4b56a`.
+The current, approved download of the **NEXORA Vet demo APK** is published on the NEXORA website and the NEXORA App Store:
+
+- NEXORA website: https://nexora.erpbright.com/products/vet-mobile/
+- NEXORA App Store: https://drpaws.ai/apps/app/2
+
+The demo build connects only to a demo clinic with synthetic data. Clinic builds that connect to your own Odoo are arranged with the NEXORA team: https://drpaws.ai/apps/contact
+
+## Older test release
+
+The earlier test release (`v0.1.0-test-20261123`, debug-signed, for internal testing only) has been withdrawn from public download. It is no longer offered here.
+
+---
+
+## تنزيل NEXORA Vet
+
+النسخة التجريبية المعتمدة الحالية من تطبيق **NEXORA Vet** (APK) متاحة على موقع NEXORA ومتجر تطبيقات NEXORA:
+
+- موقع NEXORA: https://nexora.erpbright.com/products/vet-mobile/
+- متجر تطبيقات NEXORA: https://drpaws.ai/apps/app/2
+
+تتصل النسخة التجريبية بعيادة عرض ببيانات تجريبية فقط. للتواصل مع فريق NEXORA: https://drpaws.ai/apps/contact
